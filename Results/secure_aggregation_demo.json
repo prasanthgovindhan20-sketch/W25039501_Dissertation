@@ -1,0 +1,5 @@
+{
+  "max_abs_difference_serverSum_vs_trueSum": 5.066394792585527e-07,
+  "mean_L2_distance_masked_vs_raw_update": 229.00127237864552,
+  "interpretation": "The server-visible aggregate matches the true sum of updates (difference is floating-point noise), confirming correct secure aggregation; the mean distance between each client's masked message and its raw update is large, confirming the server cannot recover any individual client's raw update from what it observes."
+}

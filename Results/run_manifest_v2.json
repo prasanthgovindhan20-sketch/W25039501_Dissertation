@@ -1,0 +1,37 @@
+{
+  "generated_at_utc": "2026-08-26T01:46:24.009316+00:00",
+  "run_mode": "FULL",
+  "rq1_status": "LOADED FROM PRIOR ACCEPTED RESULTS, NOT RECOMPUTED (audit: GREEN)",
+  "secure_aggregation_status": "LOADED FROM PRIOR ACCEPTED RESULTS, NOT RECOMPUTED (audit: GREEN)",
+  "rq2_status": "FULLY RECOMPUTED with corrections for the audit RED/AMBER items",
+  "corrections_applied": [
+    "Full 3-algorithm x 5-privacy-setting x 5-seed RQ2 matrix (was FedAvg-only)",
+    "Exact ground-truth batch capture via Flower metrics bytes (was RNG-replay proxy)",
+    "Per-example clip -> sum -> noise -> average DP-SGD for all 3 algorithms (was aggregate-batch clipping)",
+    "DLG (batch=8, reconstruction only) separated from analytic iDLG (batch=1, label inference) -- no conflation",
+    "Supplementary per-user statistical-unit robustness check for H1 (using existing data, no rerun)",
+    "DP language corrected to targeted, accountant-verified epsilon per audit wording"
+  ],
+  "final_verdicts": {
+    "H1_seed_level": "NOT SUPPORTED",
+    "H1_per_user_check": "NOT SUPPORTED",
+    "H2_corrected": "SUPPORTED"
+  },
+  "files": [
+    "approval_alignment_crosscheck_v2.csv",
+    "client_split_summary.csv",
+    "f1_by_algorithm.png",
+    "idlg_label_inference_accuracy_v2.png",
+    "reconstruction_error_by_privacy_setting.png",
+    "rq1_raw_results.csv",
+    "rq2_dlg_batch8_results_v2.csv",
+    "rq2_dlg_by_algorithm_and_privacy_v2.png",
+    "rq2_idlg_single_sample_results_v2.csv",
+    "rq2_mia_results_v2.csv",
+    "secure_aggregation_demo.json",
+    "statistical_analysis_summary.json",
+    "statistical_analysis_summary_v2.json",
+    "wesad_integrity_audit.csv",
+    "windowing_label_summary.csv"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "RQ1_H1": {
+    "seed_level_verdict_loaded_unchanged": "NOT SUPPORTED",
+    "seed_level_friedman": {
+      "chi2": 7.6000000000000085,
+      "p": 0.0223707718561655
+    },
+    "per_user_statistical_unit_check": {
+      "friedman_chi2": 98.64253393665169,
+      "friedman_p": 3.802295934395917e-22,
+      "wilcoxon_pfedme_vs_fedavg_holm_p": 1.0,
+      "wilcoxon_clusteredfl_vs_fedavg_holm_p": 1.0,
+      "verdict": "NOT SUPPORTED",
+      "n_blocks": 75
+    }
+  },
+  "RQ2_H2_corrected": {
+    "wilcoxon_W": 2850.0,
+    "wilcoxon_p": 2.6401864586600792e-14,
+    "verdict": "SUPPORTED",
+    "mean_no_dp": 2.084319220383962,
+    "mean_dp_eps_le2": 64.36451283666823,
+    "mechanism": "per-example clip + sum + Gaussian noise + average (Abadi et al. 2016), epsilon calibrated via Opacus get_noise_multiplier and independently verified via RDPAccountant.get_epsilon for the same mechanism and step count"
+  },
+  "RQ2_spearman_corrected": {
+    "rho": -0.49471182116220164,
+    "p": 6.340901931835067e-20,
+    "note": "monotonic association across ranks; not a claim of setting-by-setting monotonic means"
+  },
+  "secure_aggregation": "loaded from prior accepted results, unchanged -- see secure_aggregation_demo.json",
+  "alpha": 0.05
+}

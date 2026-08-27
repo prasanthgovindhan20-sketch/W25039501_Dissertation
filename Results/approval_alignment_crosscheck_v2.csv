@@ -1,0 +1,14 @@
+check,passed
+RQ1 loaded unchanged from accepted prior results (not recomputed),True
+Secure aggregation loaded unchanged from accepted prior results,True
+Full 3-algorithm x 5-privacy-setting x 5-seed RQ2 matrix executed,True
+"Ground truth for every DLG/iDLG attack is the exact client-returned batch (bytes), not RNG replay",True
+DP-SGD uses per-example clipping (not aggregate-batch clipping) for all 3 algorithms,True
+DP epsilon calibrated AND independently accountant-verified per configuration,True
+"DLG (reconstruction) and analytic iDLG (label inference) reported as SEPARATE conditions, not conflated",True
+MIA computed for all 3 algorithms,True
+H2 (Wilcoxon) recomputed on corrected data,True
+Spearman recomputed on corrected data,True
+"Statistical-unit robustness check added for H1 (per-user, using existing RQ1 data, no rerun)",True
+"DP language reports targeted/accountant-verified epsilon, not unconditional formal guarantee",True
+Raw CSV/JSON for the corrected matrix preserved,True
